@@ -4,6 +4,6 @@ Welcome to the try_wiki wiki!
 try to run a wiki via github
 
 ## Some links
-[angular code style](https://github.com/ronapelbaum/try_wiki/blob/master/code_style/angular/README.MD)
+[angular code style](https://github.com/ronapelbaum/try_wiki/wiki/angular-code-style)
 
-[angular code style With TypeScript](https://github.com/ronapelbaum/try_wiki/tree/master/code_style/typescript)
+[angular code style With TypeScript](https://github.com/ronapelbaum/try_wiki/wiki/angular-typescript-code-style)
